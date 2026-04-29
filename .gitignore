@@ -1,0 +1,24 @@
+# ESP-IDF build outputs
+build/
+*/build/
+
+# Managed components (restored automatically via IDF Component Manager)
+managed_components/
+*/managed_components/
+
+# Per-project sdkconfig (generated from sdkconfig.defaults on first build)
+sdkconfig
+sdkconfig.old
+*/sdkconfig
+*/sdkconfig.old
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

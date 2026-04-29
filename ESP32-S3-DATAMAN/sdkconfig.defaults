@@ -1,0 +1,18 @@
+# Целевой чип
+CONFIG_IDF_TARGET="esp32s3"
+
+# USB OTG как Host
+CONFIG_USB_OTG_SUPPORTED=y
+
+# Партиция побольше — USB-host стек крупный
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+
+# FreeRTOS / задачи USB-host
+CONFIG_FREERTOS_HZ=1000
+
+# Логи
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+
+# Flash 4 МБ (стандартно для S3 USB-OTG board)
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="4MB"

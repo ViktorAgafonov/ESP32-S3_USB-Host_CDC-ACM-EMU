@@ -1,0 +1,23 @@
+# Целевой чип
+CONFIG_IDF_TARGET="esp32s3"
+
+# USB OTG
+CONFIG_USB_OTG_SUPPORTED=y
+
+# TinyUSB: режим CDC (serial) — один интерфейс
+CONFIG_TINYUSB=y
+CONFIG_TINYUSB_CDC_ENABLED=y
+CONFIG_TINYUSB_CDC_COUNT=1
+
+# строки дескриптора по умолчанию подтянет esp_tinyusb
+# VID/PID для разработки (Espressif test)
+# (при желании можно переопределить через tinyusb_config_t.descriptor)
+
+# Партиция побольше
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+
+# 4 МБ flash
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="4MB"
+
+CONFIG_FREERTOS_HZ=1000
